@@ -24,6 +24,17 @@
 - 到期后输入激活码继续使用，激活完全离线，激活码与机器码绑定；
 - 所有文档、印章、签名都在本机处理，不上传任何服务器。
 
+## 赞助支持
+
+如果这个工具帮你省了时间，可以扫码请我喝杯咖啡。**赞助完全自愿，不影响任何功能。**
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/alipay.png" width="220" alt="支付宝收款码"><br>支付宝</td>
+    <td align="center"><img src="assets/wechat.png" width="220" alt="微信支付收款码"><br>微信支付</td>
+  </tr>
+</table>
+
 ## 校验下载
 
 ```powershell
