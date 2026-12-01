@@ -2,7 +2,7 @@
 
 **PdfSealStudio** 是一款运行在 Windows 上的 **PDF 电子盖章软件**：给合同、标书、报价单、验收单盖上**电子公章（合同章）**、**骑缝章**、**手写签名**和**日期章**，支持**批量盖章**、**PDF 合并拆分**、**打印**与**导出图片**。全程**本地离线处理**，印章图片和文档**不上传任何服务器**。
 
-> 免费试用一年，全部功能开放；到期后输入激活码继续使用。安装版与**绿色版（免安装）**同时提供。
+> 免费试用一年，全部功能开放；到期后输入激活码继续使用（永久授权 ¥500，一次性买断）。安装版与**绿色版（免安装）**同时提供。
 
 ## About (English)
 
@@ -134,16 +134,16 @@ PNG（推荐透明背景）或 JPG；建议 600 DPI 以上，软件会按 300 / 
 
 ## 下载与安装
 
-到 [Releases](../../releases) 页面下载最新版本：
+到 [Releases](../../releases) 页面下载最新版本（当前 **2.3.1**）：
 
 | 文件 | 说明 |
 | --- | --- |
-| `PdfSealStudio-Setup-x.y.z.exe` | 安装版，含开始菜单与桌面快捷方式，需管理员权限 |
-| `PdfSealStudio-Portable-x.y.z-win-x64.zip` | 绿色版，解压即用，无需安装 |
+| `PdfSealStudio-Setup-2.3.1.exe` | 安装版，含开始菜单与桌面快捷方式，需管理员权限 |
+| `PdfSealStudio-Portable-2.3.1-win-x64.zip` | 绿色版，解压即用，无需安装 |
 | `SHA256SUMS.txt` | 安装包与绿色版的 SHA-256 校验值 |
 
 ```powershell
-Get-FileHash .\PdfSealStudio-Setup-x.y.z.exe -Algorithm SHA256
+Get-FileHash .\PdfSealStudio-Setup-2.3.1.exe -Algorithm SHA256
 ```
 
 与 `SHA256SUMS.txt` 比对一致后再运行。绿色版首次运行如遇 SmartScreen「未知发布者」，选择「更多信息 → 仍要运行」。
